@@ -87,4 +87,4 @@ https://github.com/shaikalthaf0807-dotcom/DriverManagementProject
 
 ## Project Screenshots
 
-![Project Output](DriverManagementOutput.png)
+![Project Output](DriverManagementProjectOutput.png)
