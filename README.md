@@ -84,3 +84,7 @@ https://github.com/shaikalthaf0807-dotcom
 ## Project Repository
 
 https://github.com/shaikalthaf0807-dotcom/DriverManagementProject
+
+## Project Screenshots
+
+![Project Output](DriverManagementOutput.png)
